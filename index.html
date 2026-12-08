@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2e4257">
+  <meta name="description" content="Mount Washington Observatory field and technology highlights, from seven new weather stations to the launch of Mesonet API v2.">
+  <title>What the IT team did this year · Mount Washington Observatory</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/deck.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#briefing">Skip to slides</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <div class="identity">
+        <img class="wordmark" src="assets/mwobs.png" width="320" height="65" alt="Mount Washington Observatory">
+        <span class="identity-divider" aria-hidden="true"></span>
+        <span class="publication">IT year in review</span>
+      </div>
+      <div class="toolbar">
+        <button class="plain-button" type="button" id="open-photos">
+          <span class="photo-icon" aria-hidden="true"></span>Add photos
+        </button>
+        <button class="outline-button" type="button" id="present">
+          <span class="expand-icon" aria-hidden="true"></span><span id="present-label">Full screen</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="briefing" class="shell" tabindex="-1">
+    <div class="slide-ruler">
+      <span class="ruler-title">Field &amp; technology</span>
+      <span class="ruler-line" aria-hidden="true"></span>
+      <span id="counter">Slide 01 / 12</span>
+    </div>
+    <div class="stage" id="stage" role="region" aria-label="Operations highlights" aria-roledescription="carousel">
+      <section class="slide cover" id="overview" data-key="overview" data-title="Overview" aria-labelledby="overview-title">
+        <figure class="media cover-media">
+          <img class="photo" src="photos/overview/90-mount-washington.webp" alt="Snow-covered Mount Washington and its forested slopes seen from Bretton Woods." fetchpriority="high">
+          <figcaption class="caption"><span class="pin" aria-hidden="true"></span><span class="caption-text">Mount Washington from Bretton Woods</span></figcaption>
+        </figure>
+        <div class="cover-copy">
+          <p class="kicker"><span></span>2026 IT highlights</p>
+          <h1 id="overview-title">What the IT team<br>did this year</h1>
+          <p class="cover-intro">New stations, a restored camera at Bretton Woods, and the systems behind the weather observations.</p>
+          <dl class="cover-stats">
+            <div><dt>New stations</dt><dd>7</dd></div>
+            <div><dt>Sites serviced</dt><dd>4</dd></div>
+            <div><dt>Mesonet API</dt><dd>v2</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="slide spread" id="stations" data-key="stations" data-title="New stations" aria-labelledby="stations-title">
+        <div class="slide-copy">
+          <p class="kicker"><span></span>Weather stations</p>
+          <h2 id="stations-title">Seven new weather stations</h2>
+          <p class="lead">The team completed seven stations. Here are four of the new sites.</p>
+          <ul class="site-names">
+            <li>Dartmouth</li><li>Star Island</li><li>Black Mountain summit</li><li>Gunstock</li>
+          </ul>
+        </div>
+        <figure class="media side-media">
+          <img class="photo" src="assets/summit-observatory.webp" alt="The observatory building on the rocky summit of Mount Washington." loading="lazy">
+          <figcaption class="caption"><span class="pin" aria-hidden="true"></span><span class="caption-text">Mount Washington summit</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="slide spread" id="repairs" data-key="repairs" data-title="Repairs &amp; upgrades" aria-labelledby="repairs-title">
+        <div class="slide-copy">
+          <p class="kicker"><span></span>Station maintenance</p>
+          <h2 id="repairs-title">Four sites repaired or upgraded</h2>
+          <p class="lead">Crews worked on four weather station sites, including these three.</p>
+          <ul class="site-names">
+            <li>Cannon Mountain</li><li>Wildcat</li><li>Skyline</li>
+          </ul>
+          <p class="small-note">One existing-station upgrade was highlighted. The full station rebuild count is unconfirmed.</p>
+        </div>
+        <figure class="media side-media diagram-media data-media">
+          <div class="diagram" role="img" aria-label="Line drawing of a weather station mast and equipment enclosure."><div class="mast-art" aria-hidden="true"><div class="mast-antenna"></div><div class="mast-pole"></div><div class="mast-cabinet"></div><div class="mast-guy guy-left"></div><div class="mast-guy guy-right"></div><div class="mast-base"></div></div></div>
+          <figcaption class="caption"><span class="caption-text">Station mast · Illustration</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="slide spread" id="snow-depth" data-key="snow-depth" data-title="Snow depth" aria-labelledby="snow-depth-title">
+        <div class="slide-copy">
+          <p class="kicker"><span></span>Field instruments</p>
+          <h2 id="snow-depth-title">Measuring snow depth</h2>
+          <p class="lead">Crews added snow-depth sensors at multiple sites.</p>
+        </div>
+        <figure class="media side-media">
+          <img class="photo" src="assets/tuckerman-ravine.webp" alt="Aerial view of the snow-covered headwall of Tuckerman Ravine." loading="lazy">
+          <figcaption class="caption"><span class="pin" aria-hidden="true"></span><span class="caption-text">Snow in Tuckerman Ravine</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="slide spread" id="bretton-woods" data-key="bretton-woods" data-title="Bretton Woods camera" aria-labelledby="bretton-woods-title">
+        <div class="slide-copy">
+          <p class="kicker"><span></span>Camera network</p>
+          <h2 id="bretton-woods-title">Bretton Woods is back online</h2>
+          <p class="lead">The team upgraded the Bretton Woods camera and restored its feed.</p>
+        </div>
+        <figure class="media side-media">
+          <img class="photo" src="assets/mount-washington.webp" alt="Snow-covered Mount Washington viewed from Bretton Woods." loading="lazy">
+          <figcaption class="caption"><span class="pin" aria-hidden="true"></span><span class="caption-text">Mount Washington from Bretton Woods · Archive photograph</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="slide spread" id="wind" data-key="wind" data-title="Summit wind" aria-labelledby="wind-title">
+        <div class="slide-copy">
+          <p class="kicker"><span></span>Summit instruments</p>
+          <h2 id="wind-title">Rebuilding the wind instruments</h2>
+          <p class="lead">Crews completed one rebuild of the summit wind instruments.</p>
+        </div>
+        <figure class="media side-media">
+          <img class="photo" src="assets/rime-ice.webp" alt="Rime ice seen from inside Mount Washington Observatory." loading="lazy">
+          <figcaption class="caption"><span class="pin" aria-hidden="true"></span><span class="caption-text">Rime ice at the Observatory</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="slide spread" id="mesonet" data-key="mesonet" data-title="Mesonet API v2" aria-labelledby="mesonet-title">
+        <div class="slide-copy">
+          <p class="kicker"><span></span>Data systems</p>
+          <h2 id="mesonet-title">Mesonet API v2 launched</h2>
+          <p class="lead">Version 2 introduces a more modern structure for accessing weather station data.</p>
+        </div>
+        <figure class="media side-media diagram-media data-media">
+          <div class="diagram" role="img" aria-label="Layered data documents represent the new version of the Mesonet API."><div class="data-art" aria-hidden="true"><div class="data-stack layer-back"></div><div class="data-stack layer-middle"></div><div class="data-stack layer-front"><span>{ }</span><i></i><i></i><i></i></div><div class="data-wire"></div><div class="wire-node"></div></div></div>
+          <figcaption class="caption"><span class="caption-text">Mesonet API · Illustration</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="slide spread" id="mission-control" data-key="mission-control" data-title="Mission Control" aria-labelledby="mission-control-title">
+        <div class="slide-copy">
+          <p class="kicker"><span></span>Station monitoring</p>
+          <h2 id="mission-control-title">Mission Control</h2>
+          <p class="lead">The team began rolling out station health monitoring.</p><dl class="measure-list"><div><dt>Last report</dt><dd>See when a station last sent data.</dd></div><div><dt>Battery voltage</dt><dd>Track voltage trends over time.</dd></div></dl>
+        </div>
+        <figure class="media side-media diagram-media network-media">
+          <div class="diagram" role="img" aria-label="A clock and battery represent the two station-health indicators."><div class="health-art" aria-hidden="true"><div class="clock-face"><i></i><b></b></div><div class="battery-case"><span>V</span></div></div></div>
+          <figcaption class="caption"><span class="caption-text">Station health indicators · Illustration</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="slide spread" id="wifi" data-key="wifi" data-title="UniFi Wi-Fi" aria-labelledby="wifi-title">
+        <div class="slide-copy">
+          <p class="kicker"><span></span>Network infrastructure</p>
+          <h2 id="wifi-title">Wi-Fi for the 2027 rollout</h2>
+          <p class="lead">The team installed new UniFi access points ahead of the rollout.</p>
+        </div>
+        <figure class="media side-media diagram-media network-media">
+          <div class="diagram" role="img" aria-label="Line drawing of a wireless access point and its coverage rings."><div class="wireless-art" aria-hidden="true"><div class="signal-ring ring-outer"></div><div class="signal-ring ring-inner"></div><div class="access-point"><span></span></div><div class="ethernet-line"></div><div class="ethernet-plug"></div></div></div>
+          <figcaption class="caption"><span class="caption-text">Wireless access point · Illustration</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="slide spread" id="servers" data-key="servers" data-title="Server maintenance" aria-labelledby="servers-title">
+        <div class="slide-copy">
+          <p class="kicker"><span></span>IT infrastructure</p>
+          <h2 id="servers-title">Server maintenance</h2>
+          <p class="lead">The team replaced failing hard drives.</p>
+        </div>
+        <figure class="media side-media diagram-media data-media">
+          <div class="diagram" role="img" aria-label="Cutaway illustration of a hard drive with a platter and actuator arm."><div class="drive-art" aria-hidden="true"><div class="drive-body"><div class="drive-platter"><i></i></div><div class="drive-arm"></div><div class="drive-port"></div></div></div></div>
+          <figcaption class="caption"><span class="caption-text">Server hard drive · Illustration</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="slide spread" id="webcams" data-key="webcams" data-title="Webcam backend" aria-labelledby="webcams-title">
+        <div class="slide-copy">
+          <p class="kicker"><span></span>Weather webcams</p>
+          <h2 id="webcams-title">A backend for live webcams</h2>
+          <p class="lead">The team built an automated feed that retrieves two details from each live YouTube stream.</p><ul class="site-names"><li>Stream ID</li><li>Stream title</li></ul>
+        </div>
+        <figure class="media side-media diagram-media network-media">
+          <div class="diagram" role="img" aria-label="A video stream branches into two fields, stream ID and title."><div class="feed-art" aria-hidden="true"><div class="video-window"><i></i></div><div class="feed-branch"></div><div class="feed-fields"><span>Stream ID</span><span>Title</span></div></div></div>
+          <figcaption class="caption"><span class="caption-text">Webcam feed · Illustration</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="slide spread" id="more" data-key="more" data-title="More from the year" aria-labelledby="more-title">
+        <div class="slide-copy">
+          <p class="kicker"><span></span>Year in review</p>
+          <h2 id="more-title">And much more…</h2>
+          <p class="lead">A camera relocation project was also part of the year’s work. These are just some of the highlights from the IT team.</p>
+        </div>
+        <figure class="media side-media">
+          <img class="photo" src="assets/summit-observatory.webp" alt="Mount Washington Observatory above the summit trail." loading="lazy">
+          <figcaption class="caption"><span class="pin" aria-hidden="true"></span><span class="caption-text">Mount Washington Observatory</span></figcaption>
+        </figure>
+      </section>
+    </div>
+
+    <div class="index-head">
+      <h2>Slide index</h2>
+      <span class="present-count" aria-hidden="true"></span>
+      <nav class="step-controls" aria-label="Slide controls">
+        <button type="button" id="previous" class="outline-button" disabled>Previous</button>
+        <button type="button" id="next" class="primary-button">Next slide</button>
+      </nav>
+    </div>
+    <nav class="slide-index" aria-label="Slide index">
+      <a href="#overview" aria-current="step"><small>01</small><span>Overview</span></a>
+      <a href="#stations"><small>02</small><span>New stations</span></a>
+      <a href="#repairs"><small>03</small><span>Repairs &amp; upgrades</span></a>
+      <a href="#snow-depth"><small>04</small><span>Snow depth</span></a>
+      <a href="#bretton-woods"><small>05</small><span>Bretton Woods camera</span></a>
+      <a href="#wind"><small>06</small><span>Summit wind</span></a>
+      <a href="#mesonet"><small>07</small><span>Mesonet API v2</span></a>
+      <a href="#mission-control"><small>08</small><span>Mission Control</span></a>
+      <a href="#wifi"><small>09</small><span>UniFi Wi-Fi</span></a>
+      <a href="#servers"><small>10</small><span>Server maintenance</span></a>
+      <a href="#webcams"><small>11</small><span>Webcam backend</span></a>
+      <a href="#more"><small>12</small><span>More from the year</span></a>
+    </nav>
+    <footer class="footer">
+      <span>Use the left and right arrow keys to change slides.</span>
+      <button type="button" class="text-link" id="open-credits">Image credits</button>
+    </footer>
+    <p id="announcement" class="sr-only" aria-live="polite" aria-atomic="true"></p>
+  </main>
+
+  <dialog id="photo-dialog" aria-labelledby="photo-dialog-title">
+    <div class="dialog-inner">
+      <h2 id="photo-dialog-title">Add photos to a slide</h2>
+      <p>Choose a slide, upload your photos to its GitHub folder, and commit to <strong>main</strong>. The public slide updates after GitHub Pages rebuilds.</p>
+      <label for="photo-folder">Slide</label>
+      <select id="photo-folder">
+        <option value="overview">01 · Overview</option>
+        <option value="stations">02 · New stations</option>
+        <option value="repairs">03 · Repairs &amp; upgrades</option>
+        <option value="snow-depth">04 · Snow depth</option>
+        <option value="bretton-woods">05 · Bretton Woods camera</option>
+        <option value="wind">06 · Summit wind</option>
+        <option value="mesonet">07 · Mesonet API v2</option>
+        <option value="mission-control">08 · Mission Control</option>
+        <option value="wifi">09 · UniFi Wi-Fi</option>
+        <option value="servers">10 · Server maintenance</option>
+        <option value="webcams">11 · Webcam backend</option>
+        <option value="more">12 · More from the year</option>
+      </select>
+      <p class="dialog-note">Use JPG, PNG, WebP, or AVIF. Files appear in filename order. A descriptive filename doubles as the photo caption.</p>
+      <div class="dialog-actions">
+        <button type="button" class="outline-button close-dialog">Close</button>
+        <a id="upload-link" class="primary-button" target="_blank" rel="noopener" href="https://github.com/Coalbee/mwobs-operations-highlights/upload/main/photos/overview">Upload on GitHub</a>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="credits-dialog" aria-labelledby="credits-title">
+    <div class="dialog-inner">
+      <h2 id="credits-title">Image credits</h2>
+      <p>The landscape photographs show Mount Washington and its surroundings.</p>
+      <ul class="credits-list">
+        <li><strong>Mount Washington from Bretton Woods</strong><span>Wwoods. Resized and displayed with a crop. <a href="https://commons.wikimedia.org/wiki/File:Mt._Washington_from_Bretton_Woods.JPG">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a></span></li>
+        <li><strong>Observatory at the Top of Mount Washington</strong><span>Rizka. Resized and displayed with a crop. <a href="https://commons.wikimedia.org/wiki/File:Observatory_at_the_Top_of_Mount_Washington.jpg">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></li>
+        <li><strong>Rime ice at the Observatory</strong><span>Ws47. Resized and displayed with a crop. <a href="https://commons.wikimedia.org/wiki/File:Mwrime.JPG">Original</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></li>
+        <li><strong>Aerial view of Tuckerman Ravine</strong><span>Kai-Uwe Allen, U.S. Forest Service. Public domain in the United States. <a href="https://commons.wikimedia.org/wiki/File:AerialViewofTuckermanRavine.jpg">Original</a></span></li>
+      </ul>
+      <div class="dialog-actions"><button type="button" class="outline-button close-dialog">Close</button></div>
+    </div>
+  </dialog>
+</body>
+</html>

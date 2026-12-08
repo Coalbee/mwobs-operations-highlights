@@ -1,0 +1,5 @@
+# Optional captions and alternative text. Keys are paths relative to the repository root.
+photos/overview/90-mount-washington.webp:
+  caption: Mount Washington from Bretton Woods
+  alt: Snow-covered Mount Washington and its forested slopes seen from Bretton Woods.
+  location: true

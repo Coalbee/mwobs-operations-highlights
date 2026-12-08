@@ -1,0 +1,6 @@
+title: What the IT team did this year
+description: Mount Washington Observatory IT highlights
+baseurl: /mwobs-operations-highlights
+url: https://coalbee.github.io
+exclude:
+  - README.md

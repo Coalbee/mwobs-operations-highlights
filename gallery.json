@@ -1,0 +1,20 @@
+---
+layout: null
+permalink: /gallery.json
+---
+{%- assign images = site.static_files | sort: 'path' -%}
+{%- assign formats = '.jpg,.jpeg,.png,.webp,.avif' | split: ',' -%}
+[
+{%- assign first_photo = true -%}
+{%- for file in images -%}
+  {%- assign parts = file.path | split: '/' -%}
+  {%- assign extension = file.extname | downcase -%}
+  {%- if parts[1] == 'photos' and formats contains extension -%}
+    {%- unless first_photo -%},{%- endunless -%}
+    {%- assign first_photo = false -%}
+    {%- assign path = file.path | remove_first: '/' -%}
+    {%- assign details = site.data.photos[path] -%}
+    {"path":{{ path | jsonify }},"caption":{{ details.caption | default: '' | jsonify }},"alt":{{ details.alt | default: '' | jsonify }},"location":{{ details.location | default: false | jsonify }}}
+  {%- endif -%}
+{%- endfor -%}
+]
